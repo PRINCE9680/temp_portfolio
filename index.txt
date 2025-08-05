@@ -1,1 +1,8 @@
 Prince Kumar
+
+My Portfolio Website
+
+A personal website showcasing my projects, skills, and contact info.
+
+Built with: HTML, CSS, JavaScript  
+Sections: Home, About, Projects, Contact
